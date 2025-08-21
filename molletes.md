@@ -1,16 +1,20 @@
-# Nombre de la receta: MOLLETES
+# Receta: Molletes  
 
-## Ingredientes 
-- 4 bolillos
-- Mantequilla
-- 1 taza de frijoles refritos
-- 100g del queso de tu preferencia *(se recomienda que se pueda deshebrar)*
-- Salsa al gusto (verde o roja)
+## Ingredientes  
+- 4 bolillos (o pan similar)  
+- Mantequilla al gusto  
+- 1 taza de frijoles refritos  
+- 100 g de queso de tu preferencia *(de preferencia que se derrita o se pueda deshebrar)*  
+- Salsa verde o roja al gusto  
 
-### Preparación
-- Partir el bolillo a lo largo y quitarle un poco del migajón
-- Poner el bolillo en la lumbre *(a fuego medio)* sobre un comal para dorarlo y en cuanto empiece a dorar, agregar la mantequila al gusto sobre el pan por la parte donde quitamos el migajón. 
-- Una vez que se disuelva la mantequilla, agregarle los frijoles y poner el queso al gusto por la parte donde se derritió la mantequilla. Se puede bajar la llama de la estufa o si no, puedes introducir al horno la preparación para que se derrita el queso. 
-- Una vez derretido el queso, puedes agregar la salsa de tu preferencia o cualquier condimento extra para disfrutar tus molletes.
+## Preparación  
+1. Parte los bolillos a lo largo y retira un poco del migajón.  
+2. Coloca los panes en un comal a fuego medio para dorarlos.  
+3. Cuando empiecen a dorar, unta mantequilla en la parte donde retiraste el migajón.  
+4. Deja que la mantequilla se derrita, luego añade una capa de frijoles refritos y coloca el queso encima.  
+5. Baja la flama o, si lo prefieres, lleva los molletes al horno hasta que el queso se derrita.  
+6. Finalmente, agrega la salsa de tu preferencia o condimentos extra para darles más sabor.  
 
-**¡Listo! Buen provecho :) 
+---
+
+✨ **¡Listo! Disfruta unos molletes calientitos y deliciosos.**
